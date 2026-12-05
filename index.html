@@ -2812,6 +2812,9 @@ html.ty #app section.vhero.fs:not(.whero):not(.cpmini) h1{font-size:clamp(40px,c
 
 /* 검토용 하단 도구 막대 숨김 (브랜드 컬러 시안 토글 · devbar) */
 .brandtoggle,.devbar{display:none!important}
+
+/* 모바일 하단 탭바: 화면 하단에 완전히 고정 (스크롤 시 흔들림 방지) */
+@media (max-width:1099px){#mbar.mbar{position:fixed!important;bottom:0!important;top:auto!important;transform:translate3d(0,0,0)!important;-webkit-transform:translate3d(0,0,0)!important;will-change:transform;backface-visibility:hidden;transition:none!important;animation:none!important}}
 </style>
 
 </head>
