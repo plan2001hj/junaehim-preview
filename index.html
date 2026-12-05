@@ -3688,7 +3688,7 @@ const Pages = {
     ];
     return `
     <section class="hero2 fs" data-comp="Hero" data-src=" ← site">
-      <div class="bg" data-plx=".25" aria-hidden="true"><div class="slides s4">${["hb0","hb4","hb3","hb1"].map((k,i)=>`<img src="${(HERO_MQ&&HERO_MQ.matches&&PHOTOS[k+"_m"])||PHOTOS[k]}" alt="" style="--i:${i}">`).join("")}</div>${heroVideo()}</div><div class="shade" aria-hidden="true"></div>
+      <div class="bg" data-plx=".25" aria-hidden="true"><div class="slides s4">${["hb0","hb4","hb3","hb1"].map((k,i)=>`<img src="${(HERO_MQ&&HERO_MQ.matches&&PHOTOS[k+"_m"])||PHOTOS[k]}" alt="" style="--i:${i}">`).join("")}</div></div><div class="shade" aria-hidden="true"></div>
       <span class="phlabel">주일예배 영상(유튜브) 60–90초 구간 반복 · 로딩 전에는 사진</span>
       <div class="wrap hero2-in" data-fade>
         <div class="hero2-txt">
